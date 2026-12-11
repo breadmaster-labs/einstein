@@ -1,0 +1,8 @@
+# PyTorch with CUDA comes from the PyTorch index:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.5
+numpy
+tokenizers
+safetensors
+datasets
+rich

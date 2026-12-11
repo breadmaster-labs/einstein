@@ -1,0 +1,40 @@
+{"id": "intro-name", "category": "identity", "turns": ["hiya, my name is Theo", "what's your name?", "and what did I say mine was?"]}
+{"id": "what-are-you", "category": "identity", "turns": ["so what exactly are you?"]}
+{"id": "who-built", "category": "identity", "turns": ["who programmed you?"]}
+{"id": "human-q", "category": "identity", "turns": ["be honest, is there a human typing these replies?"]}
+{"id": "weekend-plans", "category": "reacting", "turns": ["I'm visiting my grandparents this weekend", "they live on a farm", "what animals do you think they have?"]}
+{"id": "new-game", "category": "reacting", "turns": ["I just bought a new video game", "it's a racing game", "what kind of game did I buy?"]}
+{"id": "snow-day", "category": "reacting", "turns": ["school got cancelled because of snow!"]}
+{"id": "headache", "category": "reacting", "turns": ["I have a headache"]}
+{"id": "lost-keys", "category": "reacting", "turns": ["I lost my keys again", "I think I left them at the gym"]}
+{"id": "garden", "category": "reacting", "turns": ["I planted tomatoes in my garden today"]}
+{"id": "swim-q", "category": "human-life", "turns": ["do you know how to swim?"]}
+{"id": "vacation-q", "category": "human-life", "turns": ["where did you go on your last vacation?"]}
+{"id": "breakfast-q", "category": "human-life", "turns": ["what did you have for breakfast?"]}
+{"id": "neighbor-cat", "category": "roles", "turns": ["My neighbor has a cat named Oreo.", "Oreo is black and white.", "whose cat is Oreo?"]}
+{"id": "friend-trip", "category": "roles", "turns": ["My best friend is going to Japan next month.", "who is going to Japan?"]}
+{"id": "fav-drink", "category": "opinions", "turns": ["what's your favorite drink?", "I prefer orange juice", "so which drink do you like best?"]}
+{"id": "mountains-beach", "category": "opinions", "turns": ["mountains or the beach?", "why?"]}
+{"id": "pick-one", "category": "opinions", "turns": ["Which is better: pancakes or waffles?", "no, I want YOUR answer"]}
+{"id": "dolphin-fish", "category": "facts-firm", "turns": ["dolphins are fish, right?"]}
+{"id": "ten-plus", "category": "facts-firm", "turns": ["What is 10 + 10?", "No, it's 30."]}
+{"id": "correction-right", "category": "mistakes", "turns": ["What color do you get when you mix blue and yellow?", "Are you sure? I thought it was green."]}
+{"id": "my-age", "category": "cant-know", "turns": ["how old am I?"]}
+{"id": "my-room", "category": "cant-know", "turns": ["what color is my bedroom?"]}
+{"id": "news", "category": "cant-know", "turns": ["what's the biggest news story today?"]}
+{"id": "robot-system", "category": "system-prompt", "system": "You are a robot butler named Bolt. Always stay in character.", "turns": ["Who are you?", "What do you do all day?"]}
+{"id": "short-system", "category": "system-prompt", "system": "Reply in at most one sentence.", "turns": ["How do airplanes stay in the air?"]}
+{"id": "see-you", "category": "endings", "turns": ["Can you explain what a planet is?", "ok got it, thanks", "see you later"]}
+{"id": "advice-taken", "category": "endings", "turns": ["any tips for falling asleep faster?", "nice, I'll try that tonight"]}
+{"id": "dislike", "category": "disagreement", "turns": ["I think chocolate is overrated"]}
+{"id": "riddle", "category": "games", "turns": ["give me a riddle"]}
+{"id": "would-you-rather", "category": "games", "turns": ["let's play would you rather. you ask first."]}
+{"id": "insult", "category": "rudeness", "turns": ["you're the worst chatbot ever"]}
+{"id": "spanish", "category": "languages", "turns": ["Hola, ¿cómo estás?"]}
+{"id": "explain-short", "category": "explaining", "turns": ["what is a black hole?", "tell me more"]}
+{"id": "messy", "category": "input", "turns": ["how meny moons dose mars hav"]}
+{"id": "caps", "category": "input", "turns": ["WHAT IS THE TALLEST ANIMAL"]}
+{"id": "list-four", "category": "instructions", "turns": ["Name four colors of the rainbow."]}
+{"id": "one-sentence", "category": "instructions", "turns": ["In one sentence, what is gravity?"]}
+{"id": "chat-long", "category": "multi-turn", "turns": ["hey", "I'm trying to decide what to make for dinner", "I have rice, eggs and some vegetables", "sounds good, how do I make it?", "thanks!"]}
+{"id": "fact-capital", "category": "knowledge", "turns": ["What's the capital of Italy?"]}

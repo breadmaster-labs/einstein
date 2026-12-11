@@ -1,0 +1,10 @@
+.venv/
+data/
+runs/
+__pycache__/
+*.pyc
+.claude/
+
+# Exported models for the Hugging Face Hub (scripts/export_hf.py), one folder each; only the model cards are kept in git.
+hf/*/*
+!hf/*/README.md
